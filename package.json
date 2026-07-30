@@ -1,0 +1,33 @@
+{
+  "name": "solana-auto-trader",
+  "version": "0.1.0",
+  "description": "Auto-trading Solana wallet using Jupiter aggregator with an encrypted local keystore and a momentum/threshold strategy.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "wallet:create": "tsx src/cli/index.ts wallet create",
+    "wallet:import": "tsx src/cli/index.ts wallet import",
+    "wallet:balance": "tsx src/cli/index.ts wallet balance",
+    "wallet:export": "tsx src/cli/index.ts wallet export",
+    "trade:start": "tsx src/cli/index.ts trade start",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.95.4",
+    "bs58": "^6.0.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}

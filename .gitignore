@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.keystore.json
+wallet.keystore.json
+logs/
+*.log
+.DS_Store
